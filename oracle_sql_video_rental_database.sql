@@ -239,6 +239,8 @@ INSERT INTO rental_history (media_id, rental_date, customer_id, return_date)
     VALUES (93, DATE '2026-06-10', 103, DATE '2026-06-20');
 INSERT INTO rental_history (media_id, rental_date, customer_id, return_date)
     VALUES (94, DATE '2026-06-15', 104, DATE '2026-06-25');
+INSERT INTO rental_history (media_id, rental_date, customer_id, return_date)
+    VALUES (95, DATE '2026-06-20', 105, DATE '2026-06-30');
 
 /*
 CREATE TABLE STAR_BILLINGS (
